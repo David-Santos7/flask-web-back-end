@@ -1,0 +1,7 @@
+{% extends "layout.html" %}
+{% block body %}
+<form action="/enviaformulario" method="post">
+    <input name="nome_pessoa" placeholder="Digite o nome" type="text">
+    <input type="submit" value="Enviar">
+</form>
+{% endblock %}
